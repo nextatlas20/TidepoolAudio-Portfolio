@@ -1,0 +1,29 @@
+# Selected works for the Tidepool Audio portfolio.
+# Mirrors the "Selected Work" section of _config.yml (released works from 2021 onwards,
+# newest release year first, then alphabetical by title).
+works:
+- title: Quiet Machines
+  release_year: 2024
+  client: Tidepool Audio
+  role: Producer
+  segments: 10
+- title: The Salt Road
+  release_year: 2023
+  client: Rádio Maré
+  role: Producer and Mix Engineer
+  segments: 8
+- title: Blue Hour
+  release_year: 2022
+  client: Tidepool Audio
+  role: Producer
+  segments: 4
+- title: Field Notes from the Atlantic
+  release_year: 2022
+  client: Lisbon Sound Collective
+  role: Field Recordist and Sound Designer
+  segments: 5
+- title: Paper Lanterns
+  release_year: 2021
+  client: Northlight Studios
+  role: Assistant Audio Engineer
+  segments: 1
