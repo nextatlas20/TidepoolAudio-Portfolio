@@ -21,7 +21,7 @@ github_username: solibarra-audio
 
 # Additional icon links
 additional_links:
-  - title: Mastodon
+  - title: Mastodon (@sol@fosstodon.org)
     icon: fab fa-mastodon
     url: https://fosstodon.org/@sol
 
